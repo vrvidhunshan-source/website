@@ -1,17 +1,17 @@
   body { margin:0; font-family:Arial, sans-serif; color:#3b1a00; min-height:100vh;
-         background:linear-gradient(180deg,#fff3a0,#ffd23f,#ff9a3c,#f4511e); }
+         background: linear-gradient(180deg, #87d2f5, #47b0f5, #0f7ae5, #0047a8); }
   header { display:flex; justify-content:space-between; align-items:center; padding:5px 30px; background:rgba(0,0,0,0.6); color:#fff; }
   header a { color:#ffd23f; margin-left:20px; text-decoration:none; font-weight:bold; }
   .hero { text-align:center; padding:80px 20px; }
   .hero h1 { font-size:48px; }
-  .hero button, form button { background:#3b1a00; color:#ffd23f; border:0; border-radius:30px; padding:12px 25px; font-weight:bold; cursor:pointer; }
+  .hero button, form button { background:#002b66; color:#ffffff; border:0; border-radius:30px; padding:12px 25px; font-weight:bold; cursor:pointer; }
   .packages { display:flex; flex-wrap:wrap; gap:20px; padding:30px; }
   .card { flex:1; min-width:220px; background:#fff; border-radius:12px; padding:20px; box-shadow:0 8px 20px rgba(0,0,0,0.25); transition:0.3s; }
   .card:hover { transform:translateY(-10px); }
   .card img { width:100%; height:160px; object-fit:cover; border-radius:8px; margin-bottom:10px; }
   form { background:#fff; max-width:400px; margin:20px auto 40px; padding:25px; border-radius:12px; }
   input, select { display:block; width:100%; box-sizing:border-box; margin:10px 0; padding:10px; }
-  footer { background:#3b1a00; color:#fff; text-align:center; padding:15px; }
+  footer { background:#001d4a; color:#ffffff; text-align:center; padding:15px; }
 .gallery { padding:30px; text-align:center; }
 .photos { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px; }
 .photos img { width:100%; height:220px; object-fit:cover; border-radius:12px; transition:0.3s; }
@@ -33,7 +33,7 @@ dialog::backdrop { background:rgba(0,0,0,0.8); }
 @media (max-width:500px) { header { flex-direction:column; padding:5px 10px; } header h2 { margin:6px 0; } section, form { scroll-margin-top:100px; } .hero h1 { font-size:34px; } }
 
 .filters { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:0 0 20px; }
-.filters button { background:#fff; color:#3b1a00; border:2px solid #3b1a00; border-radius:30px; padding:8px 18px; font-weight:bold; cursor:pointer; }
+.filters button { background:#0f7ae5; color:#ffffff; border:2px solid #3b1a00; border-radius:30px; padding:8px 18px; font-weight:bold; cursor:pointer; }
 .filters button.on { background:#3b1a00; color:#ffd23f; }
 
 #photos h3 { text-align:left; margin:25px 0 12px; font-size:22px; }
